@@ -4,6 +4,11 @@ This file records changes in each release.
 
 ## Unreleased
 
+### Security
+
+- Updated `dnspython`, `filelock`, `opentelemetry-api`, and `transformers` to fix known vulnerabilities.
+- `transformers` 5.25.0 moves `huggingface-hub` to 2.8.0.
+
 ### Added
 
 - The `--pages` option selects physical PDF pages and ranges.
@@ -21,9 +26,9 @@ This file records changes in each release.
 
 ### Changed
 
-- FastMCP is 4.1.4, and ty is 0.0.92.
+- FastMCP is 4.1.4, and ty is 0.0.94.
 - Locked transitive dependencies use their current compatible versions.
-- The CodeQL workflow uses `github/codeql-action` v4.39.1.
+- The CodeQL workflow uses `github/codeql-action` v4.39.7.
 - CI no longer passes an unsupported `setup-uv` input.
 - The JSON report uses schema version 2.
 - `read_markdown` accepts sections up to 65,536 UTF-8 bytes.

@@ -11,11 +11,11 @@ license = "AGPL-3.0-or-later"
 license-files = ["LICENSE"]
 requires-python = ">=3.12,<3.13"
 dependencies = [
-    "docling-slim[convert-core,feat-ocr-mac,format-pdf,models-local,models-vlm-inline]==2.142.1",
+    "docling-slim[convert-core,feat-ocr-mac,format-pdf,models-local,models-vlm-inline]==2.144.0",
     "pdf-inspector==1.25.2",
     "pydantic==2.14.1",
     "pypdfium2==5.14.0",
-    "typer==0.26.8",
+    "typer==0.27.3",
 ]
 
 [project.optional-dependencies]
@@ -51,9 +51,9 @@ show_missing = true
 
 [dependency-groups]
 dev = [
-    "pytest==9.1.1",
+    "pytest==9.2.0",
     "pytest-cov==7.1.0",
     "reportlab==5.1.0",
-    "ruff==0.17.2",
-    "ty==0.0.92",
+    "ruff==0.17.3",
+    "ty==0.0.94",
 ]
